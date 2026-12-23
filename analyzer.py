@@ -9,17 +9,14 @@ fail_version = {}
 with open(sys.argv[1]) as file:
     for line_no, line in enumerate(file, start=1):
         if "ERROR" in line:
-            match = re.search(r"Device: #(\d+) (.+?):", line)
-            #print(line)
-            #print(match.group(1))
-            #print(match.group(2))
-            if match:
-                summary.append({"device": match.group(1), "test": match.group(2), "line": line_no})
+            error_match = re.search(r"Device: #(\d+) (.+?):", line)
+            if error_match:
+                summary.append({"device": error_match.group(1), "test": error_match.group(2), "line": line_no})
 
         if "boot ok" in line:
-            match2 = re.search(r"Device: #(\d+) firmware=([0-9.]+)",line)
-            if match2:
-                versions[match2.group(1)] = match2.group(2)
+            boot_match = re.search(r"Device: #(\d+) firmware=([0-9.]+)",line)
+            if boot_match:
+                versions[boot_match.group(1)] = boot_match.group(2)
 
 print ("Number of lines in file:", line_no)
 print("Number of failures: ", len(summary))
@@ -36,7 +33,7 @@ print("Devices per firmware version")
 fws = Counter(versions.values())
 for fw, count in fws.items():
     print(f"  {fw}: {count}")
-print("Devices per failed version:")
+print("OTA failures per failed version:")
 for item in summary:
     if item["test"] == "ota update":
         fail_version[item["device"]] = versions[item["device"]]
