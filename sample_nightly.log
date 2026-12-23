@@ -1,0 +1,817 @@
+=== NIGHTLY RUN START batch=B12 devices=40 ===
+2026-12-14 22:00:00 INFO  Device: #1 firmware=1.4.2 boot ok
+2026-12-14 22:00:25 INFO  Device: #1
+2026-12-14 22:00:25 INFO  Test: battery readout
+2026-12-14 22:00:25 INFO  Status: Pass
+2026-12-14 22:00:33 INFO  Device: #1
+2026-12-14 22:00:33 INFO  Test: mqtt connect
+2026-12-14 22:00:33 INFO  Status: Pass
+2026-12-14 22:01:01 INFO  Device: #1
+2026-12-14 22:01:01 INFO  Test: keepalive timeout
+2026-12-14 22:01:01 INFO  Status: Pass
+2026-12-14 22:01:19 INFO  Device: #1
+2026-12-14 22:01:19 INFO  Test: ota update
+2026-12-14 22:01:19 ERROR Device: #1 ota update: CRC mismatch after download
+2026-12-14 22:01:19 INFO  Status: Fail
+2026-12-14 22:01:28 INFO  Device: #1
+2026-12-14 22:01:28 INFO  Test: rf link check
+2026-12-14 22:01:28 INFO  Status: Pass
+2026-12-14 22:01:36 INFO  Device: #1
+2026-12-14 22:01:36 INFO  Test: sleep current
+2026-12-14 22:01:36 WARN  Device: #1 retry 1 on sleep current
+2026-12-14 22:01:36 INFO  Status: Pass
+2026-12-14 22:01:36 INFO  Device: #2 firmware=1.4.2 boot ok
+2026-12-14 22:01:55 INFO  Device: #2
+2026-12-14 22:01:55 INFO  Test: battery readout
+2026-12-14 22:01:55 INFO  Status: Pass
+2026-12-14 22:02:03 INFO  Device: #2
+2026-12-14 22:02:03 INFO  Test: mqtt connect
+2026-12-14 22:02:03 INFO  Status: Pass
+2026-12-14 22:02:22 INFO  Device: #2
+2026-12-14 22:02:22 INFO  Test: keepalive timeout
+2026-12-14 22:02:22 INFO  Status: Pass
+2026-12-14 22:02:45 INFO  Device: #2
+2026-12-14 22:02:45 INFO  Test: ota update
+2026-12-14 22:02:45 INFO  Status: Pass
+2026-12-14 22:03:09 INFO  Device: #2
+2026-12-14 22:03:09 INFO  Test: rf link check
+2026-12-14 22:03:09 INFO  Status: Pass
+2026-12-14 22:03:20 INFO  Device: #2
+2026-12-14 22:03:20 INFO  Test: sleep current
+2026-12-14 22:03:20 INFO  Status: Pass
+2026-12-14 22:03:20 INFO  Device: #3 firmware=1.4.3 boot ok
+2026-12-14 22:03:48 INFO  Device: #3
+2026-12-14 22:03:48 INFO  Test: battery readout
+2026-12-14 22:03:48 INFO  Status: Pass
+2026-12-14 22:03:56 INFO  Device: #3
+2026-12-14 22:03:56 INFO  Test: mqtt connect
+2026-12-14 22:03:56 INFO  Status: Pass
+2026-12-14 22:04:35 INFO  Device: #3
+2026-12-14 22:04:35 INFO  Test: keepalive timeout
+2026-12-14 22:04:35 INFO  Status: Pass
+2026-12-14 22:05:09 INFO  Device: #3
+2026-12-14 22:05:09 INFO  Test: ota update
+2026-12-14 22:05:09 ERROR Device: #3 ota update: CRC mismatch after download
+2026-12-14 22:05:09 INFO  Status: Fail
+2026-12-14 22:05:25 INFO  Device: #3
+2026-12-14 22:05:25 INFO  Test: rf link check
+2026-12-14 22:05:25 INFO  Status: Pass
+2026-12-14 22:05:49 INFO  Device: #3
+2026-12-14 22:05:49 INFO  Test: sleep current
+2026-12-14 22:05:49 INFO  Status: Pass
+2026-12-14 22:05:49 INFO  Device: #4 firmware=1.4.2 boot ok
+2026-12-14 22:06:22 INFO  Device: #4
+2026-12-14 22:06:22 INFO  Test: battery readout
+2026-12-14 22:06:22 INFO  Status: Pass
+2026-12-14 22:06:34 INFO  Device: #4
+2026-12-14 22:06:34 INFO  Test: mqtt connect
+2026-12-14 22:06:34 INFO  Status: Pass
+2026-12-14 22:07:00 INFO  Device: #4
+2026-12-14 22:07:00 INFO  Test: keepalive timeout
+2026-12-14 22:07:00 INFO  Status: Pass
+2026-12-14 22:07:07 INFO  Device: #4
+2026-12-14 22:07:07 INFO  Test: ota update
+2026-12-14 22:07:07 WARN  Device: #4 retry 1 on ota update
+2026-12-14 22:07:07 INFO  Status: Pass
+2026-12-14 22:07:47 INFO  Device: #4
+2026-12-14 22:07:47 INFO  Test: rf link check
+2026-12-14 22:07:47 INFO  Status: Pass
+2026-12-14 22:08:12 INFO  Device: #4
+2026-12-14 22:08:12 INFO  Test: sleep current
+2026-12-14 22:08:12 INFO  Status: Pass
+2026-12-14 22:08:12 INFO  Device: #5 firmware=1.4.2 boot ok
+2026-12-14 22:08:48 INFO  Device: #5
+2026-12-14 22:08:48 INFO  Test: battery readout
+2026-12-14 22:08:48 INFO  Status: Pass
+2026-12-14 22:08:58 INFO  Device: #5
+2026-12-14 22:08:58 INFO  Test: mqtt connect
+2026-12-14 22:08:58 INFO  Status: Pass
+2026-12-14 22:09:07 INFO  Device: #5
+2026-12-14 22:09:07 INFO  Test: keepalive timeout
+2026-12-14 22:09:07 INFO  Status: Pass
+2026-12-14 22:09:40 INFO  Device: #5
+2026-12-14 22:09:40 INFO  Test: ota update
+2026-12-14 22:09:40 INFO  Status: Pass
+2026-12-14 22:10:07 INFO  Device: #5
+2026-12-14 22:10:07 INFO  Test: rf link check
+2026-12-14 22:10:07 ERROR Device: #5 rf link check: no ACK from gateway
+2026-12-14 22:10:07 INFO  Status: Fail
+2026-12-14 22:10:22 INFO  Device: #5
+2026-12-14 22:10:22 INFO  Test: sleep current
+2026-12-14 22:10:22 INFO  Status: Pass
+2026-12-14 22:10:22 INFO  Device: #6 firmware=1.4.3 boot ok
+2026-12-14 22:10:40 INFO  Device: #6
+2026-12-14 22:10:40 INFO  Test: battery readout
+2026-12-14 22:10:40 WARN  Device: #6 retry 1 on battery readout
+2026-12-14 22:10:40 INFO  Status: Pass
+2026-12-14 22:11:00 INFO  Device: #6
+2026-12-14 22:11:00 INFO  Test: mqtt connect
+2026-12-14 22:11:00 INFO  Status: Pass
+2026-12-14 22:11:36 INFO  Device: #6
+2026-12-14 22:11:36 INFO  Test: keepalive timeout
+2026-12-14 22:11:36 INFO  Status: Pass
+2026-12-14 22:12:16 INFO  Device: #6
+2026-12-14 22:12:16 INFO  Test: ota update
+2026-12-14 22:12:16 WARN  Device: #6 retry 1 on ota update
+2026-12-14 22:12:16 ERROR Device: #6 ota update: CRC mismatch after download
+2026-12-14 22:12:16 INFO  Status: Fail
+2026-12-14 22:12:48 INFO  Device: #6
+2026-12-14 22:12:48 INFO  Test: rf link check
+2026-12-14 22:12:48 INFO  Status: Pass
+2026-12-14 22:13:19 INFO  Device: #6
+2026-12-14 22:13:19 INFO  Test: sleep current
+2026-12-14 22:13:19 INFO  Status: Pass
+2026-12-14 22:13:19 INFO  Device: #7 firmware=1.4.2 boot ok
+2026-12-14 22:13:48 INFO  Device: #7
+2026-12-14 22:13:48 INFO  Test: battery readout
+2026-12-14 22:13:48 INFO  Status: Pass
+2026-12-14 22:14:04 INFO  Device: #7
+2026-12-14 22:14:04 INFO  Test: mqtt connect
+2026-12-14 22:14:04 INFO  Status: Pass
+2026-12-14 22:14:09 INFO  Device: #7
+2026-12-14 22:14:09 INFO  Test: keepalive timeout
+2026-12-14 22:14:09 INFO  Status: Pass
+2026-12-14 22:14:30 INFO  Device: #7
+2026-12-14 22:14:30 INFO  Test: ota update
+2026-12-14 22:14:30 WARN  Device: #7 retry 1 on ota update
+2026-12-14 22:14:30 INFO  Status: Pass
+2026-12-14 22:15:09 INFO  Device: #7
+2026-12-14 22:15:09 INFO  Test: rf link check
+2026-12-14 22:15:09 INFO  Status: Pass
+2026-12-14 22:15:22 INFO  Device: #7
+2026-12-14 22:15:22 INFO  Test: sleep current
+2026-12-14 22:15:22 INFO  Status: Pass
+2026-12-14 22:15:22 INFO  Device: #8 firmware=1.4.2 boot ok
+2026-12-14 22:15:30 INFO  Device: #8
+2026-12-14 22:15:30 INFO  Test: battery readout
+2026-12-14 22:15:30 INFO  Status: Pass
+2026-12-14 22:16:10 INFO  Device: #8
+2026-12-14 22:16:10 INFO  Test: mqtt connect
+2026-12-14 22:16:10 INFO  Status: Pass
+2026-12-14 22:16:21 INFO  Device: #8
+2026-12-14 22:16:21 INFO  Test: keepalive timeout
+2026-12-14 22:16:21 INFO  Status: Pass
+2026-12-14 22:16:38 INFO  Device: #8
+2026-12-14 22:16:38 INFO  Test: ota update
+2026-12-14 22:16:38 INFO  Status: Pass
+2026-12-14 22:16:53 INFO  Device: #8
+2026-12-14 22:16:53 INFO  Test: rf link check
+2026-12-14 22:16:53 INFO  Status: Pass
+2026-12-14 22:17:04 INFO  Device: #8
+2026-12-14 22:17:04 INFO  Test: sleep current
+2026-12-14 22:17:04 ERROR Device: #8 sleep current: measured 14.2 uA, limit 2.0 uA
+2026-12-14 22:17:04 INFO  Status: Fail
+2026-12-14 22:17:04 INFO  Device: #9 firmware=1.4.3 boot ok
+2026-12-14 22:17:15 INFO  Device: #9
+2026-12-14 22:17:15 INFO  Test: battery readout
+2026-12-14 22:17:15 INFO  Status: Pass
+2026-12-14 22:17:24 INFO  Device: #9
+2026-12-14 22:17:24 INFO  Test: mqtt connect
+2026-12-14 22:17:24 INFO  Status: Pass
+2026-12-14 22:17:38 INFO  Device: #9
+2026-12-14 22:17:38 INFO  Test: keepalive timeout
+2026-12-14 22:17:38 INFO  Status: Pass
+2026-12-14 22:18:06 INFO  Device: #9
+2026-12-14 22:18:06 INFO  Test: ota update
+2026-12-14 22:18:06 WARN  Device: #9 retry 1 on ota update
+2026-12-14 22:18:06 ERROR Device: #9 ota update: CRC mismatch after download
+2026-12-14 22:18:06 INFO  Status: Fail
+2026-12-14 22:18:42 INFO  Device: #9
+2026-12-14 22:18:42 INFO  Test: rf link check
+2026-12-14 22:18:42 INFO  Status: Pass
+2026-12-14 22:19:17 INFO  Device: #9
+2026-12-14 22:19:17 INFO  Test: sleep current
+2026-12-14 22:19:17 WARN  Device: #9 retry 1 on sleep current
+2026-12-14 22:19:17 INFO  Status: Pass
+2026-12-14 22:19:17 INFO  Device: #10 firmware=1.4.2 boot ok
+2026-12-14 22:19:43 INFO  Device: #10
+2026-12-14 22:19:43 INFO  Test: battery readout
+2026-12-14 22:19:43 INFO  Status: Pass
+2026-12-14 22:19:58 INFO  Device: #10
+2026-12-14 22:19:58 INFO  Test: mqtt connect
+2026-12-14 22:19:58 INFO  Status: Pass
+2026-12-14 22:20:36 INFO  Device: #10
+2026-12-14 22:20:36 INFO  Test: keepalive timeout
+2026-12-14 22:20:36 INFO  Status: Pass
+2026-12-14 22:20:42 INFO  Device: #10
+2026-12-14 22:20:42 INFO  Test: ota update
+2026-12-14 22:20:42 INFO  Status: Pass
+2026-12-14 22:20:52 INFO  Device: #10
+2026-12-14 22:20:52 INFO  Test: rf link check
+2026-12-14 22:20:52 INFO  Status: Pass
+2026-12-14 22:21:20 INFO  Device: #10
+2026-12-14 22:21:20 INFO  Test: sleep current
+2026-12-14 22:21:20 INFO  Status: Pass
+2026-12-14 22:21:20 INFO  Device: #11 firmware=1.4.2 boot ok
+2026-12-14 22:21:39 INFO  Device: #11
+2026-12-14 22:21:39 INFO  Test: battery readout
+2026-12-14 22:21:39 INFO  Status: Pass
+2026-12-14 22:22:05 INFO  Device: #11
+2026-12-14 22:22:05 INFO  Test: mqtt connect
+2026-12-14 22:22:05 INFO  Status: Pass
+2026-12-14 22:22:22 INFO  Device: #11
+2026-12-14 22:22:22 INFO  Test: keepalive timeout
+2026-12-14 22:22:22 INFO  Status: Pass
+2026-12-14 22:22:41 INFO  Device: #11
+2026-12-14 22:22:41 INFO  Test: ota update
+2026-12-14 22:22:41 INFO  Status: Pass
+2026-12-14 22:22:47 INFO  Device: #11
+2026-12-14 22:22:47 INFO  Test: rf link check
+2026-12-14 22:22:47 INFO  Status: Pass
+2026-12-14 22:23:22 INFO  Device: #11
+2026-12-14 22:23:22 INFO  Test: sleep current
+2026-12-14 22:23:22 INFO  Status: Pass
+2026-12-14 22:23:22 INFO  Device: #12 firmware=1.4.3 boot ok
+2026-12-14 22:23:49 INFO  Device: #12
+2026-12-14 22:23:49 INFO  Test: battery readout
+2026-12-14 22:23:49 INFO  Status: Pass
+2026-12-14 22:24:16 INFO  Device: #12
+2026-12-14 22:24:16 INFO  Test: mqtt connect
+2026-12-14 22:24:16 INFO  Status: Pass
+2026-12-14 22:24:35 INFO  Device: #12
+2026-12-14 22:24:35 INFO  Test: keepalive timeout
+2026-12-14 22:24:35 INFO  Status: Pass
+2026-12-14 22:25:01 INFO  Device: #12
+2026-12-14 22:25:01 INFO  Test: ota update
+2026-12-14 22:25:01 ERROR Device: #12 ota update: CRC mismatch after download
+2026-12-14 22:25:01 INFO  Status: Fail
+2026-12-14 22:25:06 INFO  Device: #12
+2026-12-14 22:25:06 INFO  Test: rf link check
+2026-12-14 22:25:06 INFO  Status: Pass
+2026-12-14 22:25:16 INFO  Device: #12
+2026-12-14 22:25:16 INFO  Test: sleep current
+2026-12-14 22:25:16 WARN  Device: #12 retry 1 on sleep current
+2026-12-14 22:25:16 INFO  Status: Pass
+2026-12-14 22:25:16 INFO  Device: #13 firmware=1.4.2 boot ok
+2026-12-14 22:25:45 INFO  Device: #13
+2026-12-14 22:25:45 INFO  Test: battery readout
+2026-12-14 22:25:45 INFO  Status: Pass
+2026-12-14 22:26:20 INFO  Device: #13
+2026-12-14 22:26:20 INFO  Test: mqtt connect
+2026-12-14 22:26:20 INFO  Status: Pass
+2026-12-14 22:26:46 INFO  Device: #13
+2026-12-14 22:26:46 INFO  Test: keepalive timeout
+2026-12-14 22:26:46 INFO  Status: Pass
+2026-12-14 22:27:16 INFO  Device: #13
+2026-12-14 22:27:16 INFO  Test: ota update
+2026-12-14 22:27:16 INFO  Status: Pass
+2026-12-14 22:27:26 INFO  Device: #13
+2026-12-14 22:27:26 INFO  Test: rf link check
+2026-12-14 22:27:26 INFO  Status: Pass
+2026-12-14 22:27:39 INFO  Device: #13
+2026-12-14 22:27:39 INFO  Test: sleep current
+2026-12-14 22:27:39 ERROR Device: #13 sleep current: measured 14.2 uA, limit 2.0 uA
+2026-12-14 22:27:39 INFO  Status: Fail
+2026-12-14 22:27:39 INFO  Device: #14 firmware=1.4.2 boot ok
+2026-12-14 22:28:13 INFO  Device: #14
+2026-12-14 22:28:13 INFO  Test: battery readout
+2026-12-14 22:28:13 WARN  Device: #14 retry 1 on battery readout
+2026-12-14 22:28:13 INFO  Status: Pass
+2026-12-14 22:28:48 INFO  Device: #14
+2026-12-14 22:28:48 INFO  Test: mqtt connect
+2026-12-14 22:28:48 INFO  Status: Pass
+2026-12-14 22:29:28 INFO  Device: #14
+2026-12-14 22:29:28 INFO  Test: keepalive timeout
+2026-12-14 22:29:28 WARN  Device: #14 retry 1 on keepalive timeout
+2026-12-14 22:29:28 INFO  Status: Pass
+2026-12-14 22:29:39 INFO  Device: #14
+2026-12-14 22:29:39 INFO  Test: ota update
+2026-12-14 22:29:39 INFO  Status: Pass
+2026-12-14 22:30:11 INFO  Device: #14
+2026-12-14 22:30:11 INFO  Test: rf link check
+2026-12-14 22:30:11 INFO  Status: Pass
+2026-12-14 22:30:29 INFO  Device: #14
+2026-12-14 22:30:29 INFO  Test: sleep current
+2026-12-14 22:30:29 ERROR Device: #14 sleep current: measured 14.2 uA, limit 2.0 uA
+2026-12-14 22:30:29 INFO  Status: Fail
+2026-12-14 22:30:29 INFO  Device: #15 firmware=1.4.3 boot ok
+2026-12-14 22:31:06 INFO  Device: #15
+2026-12-14 22:31:06 INFO  Test: battery readout
+2026-12-14 22:31:06 INFO  Status: Pass
+2026-12-14 22:31:27 INFO  Device: #15
+2026-12-14 22:31:27 INFO  Test: mqtt connect
+2026-12-14 22:31:27 INFO  Status: Pass
+2026-12-14 22:31:35 INFO  Device: #15
+2026-12-14 22:31:35 INFO  Test: keepalive timeout
+2026-12-14 22:31:35 INFO  Status: Pass
+2026-12-14 22:32:09 INFO  Device: #15
+2026-12-14 22:32:09 INFO  Test: ota update
+2026-12-14 22:32:09 INFO  Status: Pass
+2026-12-14 22:32:47 INFO  Device: #15
+2026-12-14 22:32:47 INFO  Test: rf link check
+2026-12-14 22:32:47 INFO  Status: Pass
+2026-12-14 22:33:24 INFO  Device: #15
+2026-12-14 22:33:24 INFO  Test: sleep current
+2026-12-14 22:33:24 INFO  Status: Pass
+2026-12-14 22:33:24 INFO  Device: #16 firmware=1.4.2 boot ok
+2026-12-14 22:34:01 INFO  Device: #16
+2026-12-14 22:34:01 INFO  Test: battery readout
+2026-12-14 22:34:01 ERROR Device: #16 battery readout: ADC value out of range
+2026-12-14 22:34:01 INFO  Status: Fail
+2026-12-14 22:34:17 INFO  Device: #16
+2026-12-14 22:34:17 INFO  Test: mqtt connect
+2026-12-14 22:34:17 INFO  Status: Pass
+2026-12-14 22:34:31 INFO  Device: #16
+2026-12-14 22:34:31 INFO  Test: keepalive timeout
+2026-12-14 22:34:31 INFO  Status: Pass
+2026-12-14 22:34:43 INFO  Device: #16
+2026-12-14 22:34:43 INFO  Test: ota update
+2026-12-14 22:34:43 INFO  Status: Pass
+2026-12-14 22:35:21 INFO  Device: #16
+2026-12-14 22:35:21 INFO  Test: rf link check
+2026-12-14 22:35:21 INFO  Status: Pass
+2026-12-14 22:35:32 INFO  Device: #16
+2026-12-14 22:35:32 INFO  Test: sleep current
+2026-12-14 22:35:32 WARN  Device: #16 retry 1 on sleep current
+2026-12-14 22:35:32 INFO  Status: Pass
+2026-12-14 22:35:32 INFO  Device: #17 firmware=1.4.2 boot ok
+2026-12-14 22:35:49 INFO  Device: #17
+2026-12-14 22:35:49 INFO  Test: battery readout
+2026-12-14 22:35:49 INFO  Status: Pass
+2026-12-14 22:36:26 INFO  Device: #17
+2026-12-14 22:36:26 INFO  Test: mqtt connect
+2026-12-14 22:36:26 WARN  Device: #17 retry 1 on mqtt connect
+2026-12-14 22:36:26 INFO  Status: Pass
+2026-12-14 22:36:35 INFO  Device: #17
+2026-12-14 22:36:35 INFO  Test: keepalive timeout
+2026-12-14 22:36:35 INFO  Status: Pass
+2026-12-14 22:37:12 INFO  Device: #17
+2026-12-14 22:37:12 INFO  Test: ota update
+2026-12-14 22:37:12 INFO  Status: Pass
+2026-12-14 22:37:34 INFO  Device: #17
+2026-12-14 22:37:34 INFO  Test: rf link check
+2026-12-14 22:37:34 INFO  Status: Pass
+2026-12-14 22:38:09 INFO  Device: #17
+2026-12-14 22:38:09 INFO  Test: sleep current
+2026-12-14 22:38:09 INFO  Status: Pass
+2026-12-14 22:38:09 INFO  Device: #18 firmware=1.4.3 boot ok
+2026-12-14 22:38:47 INFO  Device: #18
+2026-12-14 22:38:47 INFO  Test: battery readout
+2026-12-14 22:38:47 INFO  Status: Pass
+2026-12-14 22:39:08 INFO  Device: #18
+2026-12-14 22:39:08 INFO  Test: mqtt connect
+2026-12-14 22:39:08 INFO  Status: Pass
+2026-12-14 22:39:25 INFO  Device: #18
+2026-12-14 22:39:25 INFO  Test: keepalive timeout
+2026-12-14 22:39:25 WARN  Device: #18 retry 1 on keepalive timeout
+2026-12-14 22:39:25 INFO  Status: Pass
+2026-12-14 22:39:37 INFO  Device: #18
+2026-12-14 22:39:37 INFO  Test: ota update
+2026-12-14 22:39:37 ERROR Device: #18 ota update: CRC mismatch after download
+2026-12-14 22:39:37 INFO  Status: Fail
+2026-12-14 22:39:57 INFO  Device: #18
+2026-12-14 22:39:57 INFO  Test: rf link check
+2026-12-14 22:39:57 INFO  Status: Pass
+2026-12-14 22:40:21 INFO  Device: #18
+2026-12-14 22:40:21 INFO  Test: sleep current
+2026-12-14 22:40:21 INFO  Status: Pass
+2026-12-14 22:40:21 INFO  Device: #19 firmware=1.4.2 boot ok
+2026-12-14 22:40:35 INFO  Device: #19
+2026-12-14 22:40:35 INFO  Test: battery readout
+2026-12-14 22:40:35 INFO  Status: Pass
+2026-12-14 22:41:03 INFO  Device: #19
+2026-12-14 22:41:03 INFO  Test: mqtt connect
+2026-12-14 22:41:03 INFO  Status: Pass
+2026-12-14 22:41:37 INFO  Device: #19
+2026-12-14 22:41:37 INFO  Test: keepalive timeout
+2026-12-14 22:41:37 INFO  Status: Pass
+2026-12-14 22:42:07 INFO  Device: #19
+2026-12-14 22:42:07 INFO  Test: ota update
+2026-12-14 22:42:07 INFO  Status: Pass
+2026-12-14 22:42:26 INFO  Device: #19
+2026-12-14 22:42:26 INFO  Test: rf link check
+2026-12-14 22:42:26 INFO  Status: Pass
+2026-12-14 22:43:03 INFO  Device: #19
+2026-12-14 22:43:03 INFO  Test: sleep current
+2026-12-14 22:43:03 INFO  Status: Pass
+2026-12-14 22:43:03 INFO  Device: #20 firmware=1.4.2 boot ok
+2026-12-14 22:43:30 INFO  Device: #20
+2026-12-14 22:43:30 INFO  Test: battery readout
+2026-12-14 22:43:30 INFO  Status: Pass
+2026-12-14 22:43:36 INFO  Device: #20
+2026-12-14 22:43:36 INFO  Test: mqtt connect
+2026-12-14 22:43:36 INFO  Status: Pass
+2026-12-14 22:43:42 INFO  Device: #20
+2026-12-14 22:43:42 INFO  Test: keepalive timeout
+2026-12-14 22:43:42 INFO  Status: Pass
+2026-12-14 22:44:05 INFO  Device: #20
+2026-12-14 22:44:05 INFO  Test: ota update
+2026-12-14 22:44:05 WARN  Device: #20 retry 1 on ota update
+2026-12-14 22:44:05 INFO  Status: Pass
+2026-12-14 22:44:24 INFO  Device: #20
+2026-12-14 22:44:24 INFO  Test: rf link check
+2026-12-14 22:44:24 WARN  Device: #20 retry 1 on rf link check
+2026-12-14 22:44:24 INFO  Status: Pass
+2026-12-14 22:44:45 INFO  Device: #20
+2026-12-14 22:44:45 INFO  Test: sleep current
+2026-12-14 22:44:45 INFO  Status: Pass
+2026-12-14 22:44:45 INFO  Device: #21 firmware=1.4.3 boot ok
+2026-12-14 22:45:01 INFO  Device: #21
+2026-12-14 22:45:01 INFO  Test: battery readout
+2026-12-14 22:45:01 WARN  Device: #21 retry 1 on battery readout
+2026-12-14 22:45:01 INFO  Status: Pass
+2026-12-14 22:45:33 INFO  Device: #21
+2026-12-14 22:45:33 INFO  Test: mqtt connect
+2026-12-14 22:45:33 INFO  Status: Pass
+2026-12-14 22:45:54 INFO  Device: #21
+2026-12-14 22:45:54 INFO  Test: keepalive timeout
+2026-12-14 22:45:54 INFO  Status: Pass
+2026-12-14 22:46:31 INFO  Device: #21
+2026-12-14 22:46:31 INFO  Test: ota update
+2026-12-14 22:46:31 INFO  Status: Pass
+2026-12-14 22:46:41 INFO  Device: #21
+2026-12-14 22:46:41 INFO  Test: rf link check
+2026-12-14 22:46:41 INFO  Status: Pass
+2026-12-14 22:46:57 INFO  Device: #21
+2026-12-14 22:46:57 INFO  Test: sleep current
+2026-12-14 22:46:57 WARN  Device: #21 retry 1 on sleep current
+2026-12-14 22:46:57 INFO  Status: Pass
+2026-12-14 22:46:57 INFO  Device: #22 firmware=1.4.2 boot ok
+2026-12-14 22:47:03 INFO  Device: #22
+2026-12-14 22:47:03 INFO  Test: battery readout
+2026-12-14 22:47:03 INFO  Status: Pass
+2026-12-14 22:47:13 INFO  Device: #22
+2026-12-14 22:47:13 INFO  Test: mqtt connect
+2026-12-14 22:47:13 INFO  Status: Pass
+2026-12-14 22:47:34 INFO  Device: #22
+2026-12-14 22:47:34 INFO  Test: keepalive timeout
+2026-12-14 22:47:34 INFO  Status: Pass
+2026-12-14 22:48:00 INFO  Device: #22
+2026-12-14 22:48:00 INFO  Test: ota update
+2026-12-14 22:48:00 INFO  Status: Pass
+2026-12-14 22:48:22 INFO  Device: #22
+2026-12-14 22:48:22 INFO  Test: rf link check
+2026-12-14 22:48:22 WARN  Device: #22 retry 1 on rf link check
+2026-12-14 22:48:22 INFO  Status: Pass
+2026-12-14 22:48:42 INFO  Device: #22
+2026-12-14 22:48:42 INFO  Test: sleep current
+2026-12-14 22:48:42 INFO  Status: Pass
+2026-12-14 22:48:42 INFO  Device: #23 firmware=1.4.2 boot ok
+2026-12-14 22:49:03 INFO  Device: #23
+2026-12-14 22:49:03 INFO  Test: battery readout
+2026-12-14 22:49:03 INFO  Status: Pass
+2026-12-14 22:49:27 INFO  Device: #23
+2026-12-14 22:49:27 INFO  Test: mqtt connect
+2026-12-14 22:49:27 INFO  Status: Pass
+2026-12-14 22:49:45 INFO  Device: #23
+2026-12-14 22:49:45 INFO  Test: keepalive timeout
+2026-12-14 22:49:45 INFO  Status: Pass
+2026-12-14 22:50:01 INFO  Device: #23
+2026-12-14 22:50:01 INFO  Test: ota update
+2026-12-14 22:50:01 INFO  Status: Pass
+2026-12-14 22:50:22 INFO  Device: #23
+2026-12-14 22:50:22 INFO  Test: rf link check
+2026-12-14 22:50:22 WARN  Device: #23 retry 1 on rf link check
+2026-12-14 22:50:22 ERROR Device: #23 rf link check: no ACK from gateway
+2026-12-14 22:50:22 INFO  Status: Fail
+2026-12-14 22:50:59 INFO  Device: #23
+2026-12-14 22:50:59 INFO  Test: sleep current
+2026-12-14 22:50:59 INFO  Status: Pass
+2026-12-14 22:50:59 INFO  Device: #24 firmware=1.4.3 boot ok
+2026-12-14 22:51:34 INFO  Device: #24
+2026-12-14 22:51:34 INFO  Test: battery readout
+2026-12-14 22:51:34 INFO  Status: Pass
+2026-12-14 22:52:06 INFO  Device: #24
+2026-12-14 22:52:06 INFO  Test: mqtt connect
+2026-12-14 22:52:06 INFO  Status: Pass
+2026-12-14 22:52:36 INFO  Device: #24
+2026-12-14 22:52:36 INFO  Test: keepalive timeout
+2026-12-14 22:52:36 INFO  Status: Pass
+2026-12-14 22:52:54 INFO  Device: #24
+2026-12-14 22:52:54 INFO  Test: ota update
+2026-12-14 22:52:54 INFO  Status: Pass
+2026-12-14 22:53:07 INFO  Device: #24
+2026-12-14 22:53:07 INFO  Test: rf link check
+2026-12-14 22:53:07 INFO  Status: Pass
+2026-12-14 22:53:15 INFO  Device: #24
+2026-12-14 22:53:15 INFO  Test: sleep current
+2026-12-14 22:53:15 WARN  Device: #24 retry 1 on sleep current
+2026-12-14 22:53:15 INFO  Status: Pass
+2026-12-14 22:53:15 INFO  Device: #25 firmware=1.4.2 boot ok
+2026-12-14 22:53:36 INFO  Device: #25
+2026-12-14 22:53:36 INFO  Test: battery readout
+2026-12-14 22:53:36 WARN  Device: #25 retry 1 on battery readout
+2026-12-14 22:53:36 INFO  Status: Pass
+2026-12-14 22:54:05 INFO  Device: #25
+2026-12-14 22:54:05 INFO  Test: mqtt connect
+2026-12-14 22:54:05 INFO  Status: Pass
+2026-12-14 22:54:28 INFO  Device: #25
+2026-12-14 22:54:28 INFO  Test: keepalive timeout
+2026-12-14 22:54:28 INFO  Status: Pass
+2026-12-14 22:54:35 INFO  Device: #25
+2026-12-14 22:54:35 INFO  Test: ota update
+2026-12-14 22:54:35 INFO  Status: Pass
+2026-12-14 22:55:08 INFO  Device: #25
+2026-12-14 22:55:08 INFO  Test: rf link check
+2026-12-14 22:55:08 ERROR Device: #25 rf link check: no ACK from gateway
+2026-12-14 22:55:08 INFO  Status: Fail
+2026-12-14 22:55:34 INFO  Device: #25
+2026-12-14 22:55:34 INFO  Test: sleep current
+2026-12-14 22:55:34 INFO  Status: Pass
+2026-12-14 22:55:34 INFO  Device: #26 firmware=1.4.2 boot ok
+2026-12-14 22:55:54 INFO  Device: #26
+2026-12-14 22:55:54 INFO  Test: battery readout
+2026-12-14 22:55:54 ERROR Device: #26 battery readout: ADC value out of range
+2026-12-14 22:55:54 INFO  Status: Fail
+2026-12-14 22:56:12 INFO  Device: #26
+2026-12-14 22:56:12 INFO  Test: mqtt connect
+2026-12-14 22:56:12 WARN  Device: #26 retry 1 on mqtt connect
+2026-12-14 22:56:12 INFO  Status: Pass
+2026-12-14 22:56:41 INFO  Device: #26
+2026-12-14 22:56:41 INFO  Test: keepalive timeout
+2026-12-14 22:56:41 INFO  Status: Pass
+2026-12-14 22:56:58 INFO  Device: #26
+2026-12-14 22:56:58 INFO  Test: ota update
+2026-12-14 22:56:58 INFO  Status: Pass
+2026-12-14 22:57:08 INFO  Device: #26
+2026-12-14 22:57:08 INFO  Test: rf link check
+2026-12-14 22:57:08 WARN  Device: #26 retry 1 on rf link check
+2026-12-14 22:57:08 INFO  Status: Pass
+2026-12-14 22:57:38 INFO  Device: #26
+2026-12-14 22:57:38 INFO  Test: sleep current
+2026-12-14 22:57:38 INFO  Status: Pass
+2026-12-14 22:57:38 INFO  Device: #27 firmware=1.4.3 boot ok
+2026-12-14 22:58:02 INFO  Device: #27
+2026-12-14 22:58:02 INFO  Test: battery readout
+2026-12-14 22:58:02 INFO  Status: Pass
+2026-12-14 22:58:40 INFO  Device: #27
+2026-12-14 22:58:40 INFO  Test: mqtt connect
+2026-12-14 22:58:40 INFO  Status: Pass
+2026-12-14 22:59:09 INFO  Device: #27
+2026-12-14 22:59:09 INFO  Test: keepalive timeout
+2026-12-14 22:59:09 INFO  Status: Pass
+2026-12-14 22:59:45 INFO  Device: #27
+2026-12-14 22:59:45 INFO  Test: ota update
+2026-12-14 22:59:45 ERROR Device: #27 ota update: CRC mismatch after download
+2026-12-14 22:59:45 INFO  Status: Fail
+2026-12-14 22:59:59 INFO  Device: #27
+2026-12-14 22:59:59 INFO  Test: rf link check
+2026-12-14 22:59:59 INFO  Status: Pass
+2026-12-14 23:00:36 INFO  Device: #27
+2026-12-14 23:00:36 INFO  Test: sleep current
+2026-12-14 23:00:36 INFO  Status: Pass
+2026-12-14 23:00:36 INFO  Device: #28 firmware=1.4.2 boot ok
+2026-12-14 23:01:13 INFO  Device: #28
+2026-12-14 23:01:13 INFO  Test: battery readout
+2026-12-14 23:01:13 INFO  Status: Pass
+2026-12-14 23:01:50 INFO  Device: #28
+2026-12-14 23:01:50 INFO  Test: mqtt connect
+2026-12-14 23:01:50 INFO  Status: Pass
+2026-12-14 23:01:56 INFO  Device: #28
+2026-12-14 23:01:56 INFO  Test: keepalive timeout
+2026-12-14 23:01:56 INFO  Status: Pass
+2026-12-14 23:02:15 INFO  Device: #28
+2026-12-14 23:02:15 INFO  Test: ota update
+2026-12-14 23:02:15 WARN  Device: #28 retry 1 on ota update
+2026-12-14 23:02:15 INFO  Status: Pass
+2026-12-14 23:02:43 INFO  Device: #28
+2026-12-14 23:02:43 INFO  Test: rf link check
+2026-12-14 23:02:43 INFO  Status: Pass
+2026-12-14 23:03:16 INFO  Device: #28
+2026-12-14 23:03:16 INFO  Test: sleep current
+2026-12-14 23:03:16 INFO  Status: Pass
+2026-12-14 23:03:16 INFO  Device: #29 firmware=1.4.2 boot ok
+2026-12-14 23:03:55 INFO  Device: #29
+2026-12-14 23:03:55 INFO  Test: battery readout
+2026-12-14 23:03:55 INFO  Status: Pass
+2026-12-14 23:04:00 INFO  Device: #29
+2026-12-14 23:04:00 INFO  Test: mqtt connect
+2026-12-14 23:04:00 WARN  Device: #29 retry 1 on mqtt connect
+2026-12-14 23:04:00 INFO  Status: Pass
+2026-12-14 23:04:37 INFO  Device: #29
+2026-12-14 23:04:37 INFO  Test: keepalive timeout
+2026-12-14 23:04:37 WARN  Device: #29 retry 1 on keepalive timeout
+2026-12-14 23:04:37 INFO  Status: Pass
+2026-12-14 23:05:15 INFO  Device: #29
+2026-12-14 23:05:15 INFO  Test: ota update
+2026-12-14 23:05:15 INFO  Status: Pass
+2026-12-14 23:05:36 INFO  Device: #29
+2026-12-14 23:05:36 INFO  Test: rf link check
+2026-12-14 23:05:36 INFO  Status: Pass
+2026-12-14 23:05:56 INFO  Device: #29
+2026-12-14 23:05:56 INFO  Test: sleep current
+2026-12-14 23:05:56 INFO  Status: Pass
+2026-12-14 23:05:56 INFO  Device: #30 firmware=1.4.3 boot ok
+2026-12-14 23:06:30 INFO  Device: #30
+2026-12-14 23:06:30 INFO  Test: battery readout
+2026-12-14 23:06:30 INFO  Status: Pass
+2026-12-14 23:07:05 INFO  Device: #30
+2026-12-14 23:07:05 INFO  Test: mqtt connect
+2026-12-14 23:07:05 INFO  Status: Pass
+2026-12-14 23:07:12 INFO  Device: #30
+2026-12-14 23:07:12 INFO  Test: keepalive timeout
+2026-12-14 23:07:12 INFO  Status: Pass
+2026-12-14 23:07:21 INFO  Device: #30
+2026-12-14 23:07:21 INFO  Test: ota update
+2026-12-14 23:07:21 INFO  Status: Pass
+2026-12-14 23:07:45 INFO  Device: #30
+2026-12-14 23:07:45 INFO  Test: rf link check
+2026-12-14 23:07:45 WARN  Device: #30 retry 1 on rf link check
+2026-12-14 23:07:45 INFO  Status: Pass
+2026-12-14 23:08:20 INFO  Device: #30
+2026-12-14 23:08:20 INFO  Test: sleep current
+2026-12-14 23:08:20 INFO  Status: Pass
+2026-12-14 23:08:20 INFO  Device: #31 firmware=1.4.2 boot ok
+2026-12-14 23:08:31 INFO  Device: #31
+2026-12-14 23:08:31 INFO  Test: battery readout
+2026-12-14 23:08:31 INFO  Status: Pass
+2026-12-14 23:08:54 INFO  Device: #31
+2026-12-14 23:08:54 INFO  Test: mqtt connect
+2026-12-14 23:08:54 INFO  Status: Pass
+2026-12-14 23:09:28 INFO  Device: #31
+2026-12-14 23:09:28 INFO  Test: keepalive timeout
+2026-12-14 23:09:28 WARN  Device: #31 retry 1 on keepalive timeout
+2026-12-14 23:09:28 INFO  Status: Pass
+2026-12-14 23:10:08 INFO  Device: #31
+2026-12-14 23:10:08 INFO  Test: ota update
+2026-12-14 23:10:08 INFO  Status: Pass
+2026-12-14 23:10:43 INFO  Device: #31
+2026-12-14 23:10:43 INFO  Test: rf link check
+2026-12-14 23:10:43 ERROR Device: #31 rf link check: no ACK from gateway
+2026-12-14 23:10:43 INFO  Status: Fail
+2026-12-14 23:11:20 INFO  Device: #31
+2026-12-14 23:11:20 INFO  Test: sleep current
+2026-12-14 23:11:20 INFO  Status: Pass
+2026-12-14 23:11:20 INFO  Device: #32 firmware=1.4.2 boot ok
+2026-12-14 23:11:42 INFO  Device: #32
+2026-12-14 23:11:42 INFO  Test: battery readout
+2026-12-14 23:11:42 ERROR Device: #32 battery readout: ADC value out of range
+2026-12-14 23:11:42 INFO  Status: Fail
+2026-12-14 23:12:00 INFO  Device: #32
+2026-12-14 23:12:00 INFO  Test: mqtt connect
+2026-12-14 23:12:00 WARN  Device: #32 retry 1 on mqtt connect
+2026-12-14 23:12:00 ERROR Device: #32 mqtt connect: CONNACK timeout
+2026-12-14 23:12:00 INFO  Status: Fail
+2026-12-14 23:12:38 INFO  Device: #32
+2026-12-14 23:12:38 INFO  Test: keepalive timeout
+2026-12-14 23:12:38 INFO  Status: Pass
+2026-12-14 23:13:15 INFO  Device: #32
+2026-12-14 23:13:15 INFO  Test: ota update
+2026-12-14 23:13:15 WARN  Device: #32 retry 1 on ota update
+2026-12-14 23:13:15 INFO  Status: Pass
+2026-12-14 23:13:43 INFO  Device: #32
+2026-12-14 23:13:43 INFO  Test: rf link check
+2026-12-14 23:13:43 INFO  Status: Pass
+2026-12-14 23:14:19 INFO  Device: #32
+2026-12-14 23:14:19 INFO  Test: sleep current
+2026-12-14 23:14:19 INFO  Status: Pass
+2026-12-14 23:14:19 INFO  Device: #33 firmware=1.4.3 boot ok
+2026-12-14 23:14:55 INFO  Device: #33
+2026-12-14 23:14:55 INFO  Test: battery readout
+2026-12-14 23:14:55 INFO  Status: Pass
+2026-12-14 23:15:09 INFO  Device: #33
+2026-12-14 23:15:09 INFO  Test: mqtt connect
+2026-12-14 23:15:09 INFO  Status: Pass
+2026-12-14 23:15:21 INFO  Device: #33
+2026-12-14 23:15:21 INFO  Test: keepalive timeout
+2026-12-14 23:15:21 WARN  Device: #33 retry 1 on keepalive timeout
+2026-12-14 23:15:21 INFO  Status: Pass
+2026-12-14 23:15:47 INFO  Device: #33
+2026-12-14 23:15:47 INFO  Test: ota update
+2026-12-14 23:15:47 WARN  Device: #33 retry 1 on ota update
+2026-12-14 23:15:47 INFO  Status: Pass
+2026-12-14 23:16:04 INFO  Device: #33
+2026-12-14 23:16:04 INFO  Test: rf link check
+2026-12-14 23:16:04 INFO  Status: Pass
+2026-12-14 23:16:27 INFO  Device: #33
+2026-12-14 23:16:27 INFO  Test: sleep current
+2026-12-14 23:16:27 WARN  Device: #33 retry 1 on sleep current
+2026-12-14 23:16:27 INFO  Status: Pass
+2026-12-14 23:16:27 INFO  Device: #34 firmware=1.4.2 boot ok
+2026-12-14 23:16:56 INFO  Device: #34
+2026-12-14 23:16:56 INFO  Test: battery readout
+2026-12-14 23:16:56 INFO  Status: Pass
+2026-12-14 23:17:24 INFO  Device: #34
+2026-12-14 23:17:24 INFO  Test: mqtt connect
+2026-12-14 23:17:24 INFO  Status: Pass
+2026-12-14 23:17:32 INFO  Device: #34
+2026-12-14 23:17:32 INFO  Test: keepalive timeout
+2026-12-14 23:17:32 WARN  Device: #34 retry 1 on keepalive timeout
+2026-12-14 23:17:32 INFO  Status: Pass
+2026-12-14 23:17:55 INFO  Device: #34
+2026-12-14 23:17:55 INFO  Test: ota update
+2026-12-14 23:17:55 WARN  Device: #34 retry 1 on ota update
+2026-12-14 23:17:55 INFO  Status: Pass
+2026-12-14 23:18:17 INFO  Device: #34
+2026-12-14 23:18:17 INFO  Test: rf link check
+2026-12-14 23:18:17 INFO  Status: Pass
+2026-12-14 23:18:45 INFO  Device: #34
+2026-12-14 23:18:45 INFO  Test: sleep current
+2026-12-14 23:18:45 INFO  Status: Pass
+2026-12-14 23:18:45 INFO  Device: #35 firmware=1.4.2 boot ok
+2026-12-14 23:18:51 INFO  Device: #35
+2026-12-14 23:18:51 INFO  Test: battery readout
+2026-12-14 23:18:51 INFO  Status: Pass
+2026-12-14 23:19:31 INFO  Device: #35
+2026-12-14 23:19:31 INFO  Test: mqtt connect
+2026-12-14 23:19:31 INFO  Status: Pass
+2026-12-14 23:19:39 INFO  Device: #35
+2026-12-14 23:19:39 INFO  Test: keepalive timeout
+2026-12-14 23:19:39 INFO  Status: Pass
+2026-12-14 23:19:52 INFO  Device: #35
+2026-12-14 23:19:52 INFO  Test: ota update
+2026-12-14 23:19:52 INFO  Status: Pass
+2026-12-14 23:20:00 INFO  Device: #35
+2026-12-14 23:20:00 INFO  Test: rf link check
+2026-12-14 23:20:00 INFO  Status: Pass
+2026-12-14 23:20:15 INFO  Device: #35
+2026-12-14 23:20:15 INFO  Test: sleep current
+2026-12-14 23:20:15 INFO  Status: Pass
+2026-12-14 23:20:15 INFO  Device: #36 firmware=1.4.3 boot ok
+2026-12-14 23:20:39 INFO  Device: #36
+2026-12-14 23:20:39 INFO  Test: battery readout
+2026-12-14 23:20:39 INFO  Status: Pass
+2026-12-14 23:21:00 INFO  Device: #36
+2026-12-14 23:21:00 INFO  Test: mqtt connect
+2026-12-14 23:21:00 INFO  Status: Pass
+2026-12-14 23:21:35 INFO  Device: #36
+2026-12-14 23:21:35 INFO  Test: keepalive timeout
+2026-12-14 23:21:35 INFO  Status: Pass
+2026-12-14 23:21:50 INFO  Device: #36
+2026-12-14 23:21:50 INFO  Test: ota update
+2026-12-14 23:21:50 WARN  Device: #36 retry 1 on ota update
+2026-12-14 23:21:50 INFO  Status: Pass
+2026-12-14 23:22:27 INFO  Device: #36
+2026-12-14 23:22:27 INFO  Test: rf link check
+2026-12-14 23:22:27 INFO  Status: Pass
+2026-12-14 23:22:46 INFO  Device: #36
+2026-12-14 23:22:46 INFO  Test: sleep current
+2026-12-14 23:22:46 INFO  Status: Pass
+2026-12-14 23:22:46 INFO  Device: #37 firmware=1.4.2 boot ok
+2026-12-14 23:23:19 INFO  Device: #37
+2026-12-14 23:23:19 INFO  Test: battery readout
+2026-12-14 23:23:19 INFO  Status: Pass
+2026-12-14 23:23:39 INFO  Device: #37
+2026-12-14 23:23:39 INFO  Test: mqtt connect
+2026-12-14 23:23:39 INFO  Status: Pass
+2026-12-14 23:23:49 INFO  Device: #37
+2026-12-14 23:23:49 INFO  Test: keepalive timeout
+2026-12-14 23:23:49 INFO  Status: Pass
+2026-12-14 23:24:06 INFO  Device: #37
+2026-12-14 23:24:06 INFO  Test: ota update
+2026-12-14 23:24:06 INFO  Status: Pass
+2026-12-14 23:24:37 INFO  Device: #37
+2026-12-14 23:24:37 INFO  Test: rf link check
+2026-12-14 23:24:37 INFO  Status: Pass
+2026-12-14 23:24:55 INFO  Device: #37
+2026-12-14 23:24:55 INFO  Test: sleep current
+2026-12-14 23:24:55 INFO  Status: Pass
+2026-12-14 23:24:55 INFO  Device: #38 firmware=1.4.2 boot ok
+2026-12-14 23:25:03 INFO  Device: #38
+2026-12-14 23:25:03 INFO  Test: battery readout
+2026-12-14 23:25:03 INFO  Status: Pass
+2026-12-14 23:25:31 INFO  Device: #38
+2026-12-14 23:25:31 INFO  Test: mqtt connect
+2026-12-14 23:25:31 INFO  Status: Pass
+2026-12-14 23:25:49 INFO  Device: #38
+2026-12-14 23:25:49 INFO  Test: keepalive timeout
+2026-12-14 23:25:49 INFO  Status: Pass
+2026-12-14 23:26:18 INFO  Device: #38
+2026-12-14 23:26:18 INFO  Test: ota update
+2026-12-14 23:26:18 INFO  Status: Pass
+2026-12-14 23:26:42 INFO  Device: #38
+2026-12-14 23:26:42 INFO  Test: rf link check
+2026-12-14 23:26:42 INFO  Status: Pass
+2026-12-14 23:26:48 INFO  Device: #38
+2026-12-14 23:26:48 INFO  Test: sleep current
+2026-12-14 23:26:48 INFO  Status: Pass
+2026-12-14 23:26:48 INFO  Device: #39 firmware=1.4.3 boot ok
+2026-12-14 23:27:23 INFO  Device: #39
+2026-12-14 23:27:23 INFO  Test: battery readout
+2026-12-14 23:27:23 INFO  Status: Pass
+2026-12-14 23:27:32 INFO  Device: #39
+2026-12-14 23:27:32 INFO  Test: mqtt connect
+2026-12-14 23:27:32 INFO  Status: Pass
+2026-12-14 23:28:10 INFO  Device: #39
+2026-12-14 23:28:10 INFO  Test: keepalive timeout
+2026-12-14 23:28:10 INFO  Status: Pass
+2026-12-14 23:28:30 INFO  Device: #39
+2026-12-14 23:28:30 INFO  Test: ota update
+2026-12-14 23:28:30 INFO  Status: Pass
+2026-12-14 23:28:44 INFO  Device: #39
+2026-12-14 23:28:44 INFO  Test: rf link check
+2026-12-14 23:28:44 INFO  Status: Pass
+2026-12-14 23:29:18 INFO  Device: #39
+2026-12-14 23:29:18 INFO  Test: sleep current
+2026-12-14 23:29:18 INFO  Status: Pass
+2026-12-14 23:29:18 INFO  Device: #40 firmware=1.4.2 boot ok
+2026-12-14 23:29:23 INFO  Device: #40
+2026-12-14 23:29:23 INFO  Test: battery readout
+2026-12-14 23:29:23 INFO  Status: Pass
+2026-12-14 23:29:30 INFO  Device: #40
+2026-12-14 23:29:30 INFO  Test: mqtt connect
+2026-12-14 23:29:30 INFO  Status: Pass
+2026-12-14 23:29:43 INFO  Device: #40
+2026-12-14 23:29:43 INFO  Test: keepalive timeout
+2026-12-14 23:29:43 INFO  Status: Pass
+2026-12-14 23:30:15 INFO  Device: #40
+2026-12-14 23:30:15 INFO  Test: ota update
+2026-12-14 23:30:15 WARN  Device: #40 retry 1 on ota update
+2026-12-14 23:30:15 INFO  Status: Pass
+2026-12-14 23:30:24 INFO  Device: #40
+2026-12-14 23:30:24 INFO  Test: rf link check
+2026-12-14 23:30:24 INFO  Status: Pass
+2026-12-14 23:30:41 INFO  Device: #40
+2026-12-14 23:30:41 INFO  Test: sleep current
+2026-12-14 23:30:41 INFO  Status: Pass
+=== NIGHTLY RUN END ===
