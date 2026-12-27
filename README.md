@@ -3,7 +3,7 @@
 A Python tool that reads nightly device test logs and summarizes the failures.
 
 ## What it does
-- Counts failures and groups them by the kinds of tests done
+- Counts failures and groups them by type of test
 - Flags devices that failed more than once
 - Compares OTA update failure rates across firmware versions
 
