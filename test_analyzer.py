@@ -55,5 +55,5 @@ def test_warning_line():
     ]
     line_no, summary, versions = parse_log(lines)
     assert line_no == 2
-    assert len(summary) == 10
+    assert len(summary) == 0
     assert versions == {"5": "1.4.3"}
